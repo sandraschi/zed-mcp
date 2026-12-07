@@ -4,3 +4,7 @@ __pycache__/
 *.egg-info/
 dist/
 build/
+
+# editor and agent backup files
+*.bak-*
+*.bak_*
